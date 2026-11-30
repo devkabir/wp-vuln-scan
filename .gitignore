@@ -1,0 +1,25 @@
+# Rust build artifacts
+/target/
+
+# Rustfmt backup files
+**/*.rs.bk
+
+# MSVC Windows debugging symbols
+*.pdb
+
+# Note: Cargo.lock is intentionally tracked because this is a binary crate.
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.*
